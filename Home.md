@@ -26,7 +26,7 @@ github: https://github.com/leipengkai
 [基于tornado框架的博客](https://github.com/leipengkai/dt_blog)
 
 
-## 技能轻单
+## 技能清单
 编程语言:熟悉Python,了解JAVA/HTML/CSS/Shell
 
 数据库相关:MYSQL/redis/mongodb
